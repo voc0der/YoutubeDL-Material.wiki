@@ -22,6 +22,7 @@ See the available pages below.
 
 ### MongoDB as backend for improved reliability and performance
 * [Setting a MongoDB backend](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Setting-a-MongoDB-backend-to-use-as-database-provider-for-YTDL-M)
+* [Update MongoDB to 8.x (current)](https://github.com/voc0der/YoutubeDL-Material/wiki/Update-MongoDB-to-8.x)
 
 ### Troubleshooting specific common errors
 * [Fixing 429 Errors](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Fixing-429-errors)
